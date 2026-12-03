@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your shopping cart at Northstar.">
+
+    <title>Shopping Cart | Northstar</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">NORTHSTAR</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                Cart (<span class="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+
+        <section class="cart-section">
+
+            <div class="cart-header">
+                <h1>Your Shopping Cart</h1>
+                <p>Review your selected products before checkout.</p>
+            </div>
+
+            <div class="cart-layout">
+
+                <!-- Cart products -->
+                <div class="cart-items" id="cart-items">
+
+                    <!-- Products will be generated with JavaScript -->
+
+                </div>
+
+                <!-- Order summary -->
+                <aside class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="cart-shipping">$0.00</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+
+                    <a href="checkout.html" class="checkout-button">
+                        Proceed to Checkout
+                    </a>
+
+                    <a href="products.html" class="continue-shopping">
+                        Continue Shopping
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Northstar. All rights reserved.</p>
+    </footer>
+
+</body>
+<script src="../js/products.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/cart-page.js"></script>
+</html>

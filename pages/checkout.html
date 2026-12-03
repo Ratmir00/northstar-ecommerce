@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Complete your Northstar order.">
+
+    <title>Checkout | Northstar</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">NORTHSTAR</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                Cart (<span class="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+
+        <section class="checkout-section">
+
+            <div class="checkout-header">
+                <h1>Checkout</h1>
+                <p>Enter your information to complete your order.</p>
+            </div>
+
+            <div class="checkout-layout">
+
+                <!-- Customer Information -->
+                <form id="checkout-form" class="checkout-form">
+
+                    <h2>Delivery Information</h2>
+
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Street Address</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postal-code">Postal Code</label>
+                            <input type="text" id="postal-code" name="postal-code" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="place-order-button" id="place-order-button">
+                        Place Order
+                    </button>
+
+                </form>
+
+                <!-- Order Summary -->
+                <aside class="checkout-summary">
+
+                    <h2>Your Order</h2>
+
+                    <div id="checkout-items">
+                        <!-- Products will appear here -->
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="checkout-subtotal">$0.00</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="checkout-shipping">$0.00</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="checkout-total">$0.00</span>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Northstar. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/checkout.js"></script>
+
+</body>
+</html>
